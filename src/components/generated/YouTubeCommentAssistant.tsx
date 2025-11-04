@@ -241,7 +241,9 @@ export default function YouTubeCommentAssistant() {
           y: 0
         }} className="mb-12 text-center" data-magicpath-id="2" data-magicpath-path="YouTubeCommentAssistant.tsx">
             <SortableContainer dndKitId="f54825a2-5dc6-4f9a-8784-e5ca327e6f91" containerType="regular" prevTag="div" className="w-16 h-16 rounded-full bg-white/5 flex items-center justify-center mx-auto mb-6" data-magicpath-id="3" data-magicpath-path="YouTubeCommentAssistant.tsx">
-              <MessageSquare className="w-8 h-8 text-white" data-magicpath-id="4" data-magicpath-path="YouTubeCommentAssistant.tsx" />
+              <MessageSquare className="w-8 h-8 text-white" data-magicpath-id="4" data-magicpath-path="YouTubeCommentAssistant.tsx" style={{
+              display: "none"
+            }} />
             </SortableContainer>
             <h1 className="text-3xl md:text-4xl font-bold text-white mb-3" data-magicpath-id="5" data-magicpath-path="YouTubeCommentAssistant.tsx">
               YouTube Comments
@@ -308,9 +310,7 @@ export default function YouTubeCommentAssistant() {
         }} transition={{
           delay: 0.4
         }} className="mt-12 text-center" data-magicpath-id="19" data-magicpath-path="YouTubeCommentAssistant.tsx">
-            <p className="text-white/30 text-xs" data-magicpath-id="20" data-magicpath-path="YouTubeCommentAssistant.tsx">
-              Made with ❤️ for content creators
-            </p>
+            <p className="text-white/30 text-xs" data-magicpath-id="20" data-magicpath-path="YouTubeCommentAssistant.tsx">Made with ❤️ for Lukas</p>
           </SortableContainer>
         </SortableContainer>
       </SortableContainer>;
