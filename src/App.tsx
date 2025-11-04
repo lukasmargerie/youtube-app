@@ -1,10 +1,10 @@
 import { useMemo } from 'react';
 import { Container, Theme } from './settings/types';
-import { LinkTreeProfile } from './components/generated/LinkTreeProfile';
+import YouTubeCommentAssistant from './components/generated/YouTubeCommentAssistant';
 
 let theme: Theme = 'dark';
 // only use 'centered' container for standalone components, never for full page apps or websites.
-let container: Container = 'centered';
+let container: Container = 'none';
 
 function App() {
   function setTheme(theme: Theme) {
@@ -19,7 +19,7 @@ function App() {
 
   const generatedComponent = useMemo(() => {
     // THIS IS WHERE THE TOP LEVEL GENRATED COMPONENT WILL BE RETURNED!
-    return <LinkTreeProfile />; // %EXPORT_STATEMENT%
+    return <YouTubeCommentAssistant />; // %EXPORT_STATEMENT%
   }, []);
 
   if (container === 'centered') {
