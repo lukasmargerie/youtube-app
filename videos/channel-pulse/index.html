@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1920, height=1080" />
+    <script src="./gsap.min.js"></script>
+    <style>
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body {
+        margin: 0;
+        width: 1920px;
+        height: 1080px;
+        overflow: hidden;
+        background: #0f0f1a;
+      }
+      body { font-family: 'Inter', sans-serif; }
+    </style>
+  </head>
+  <body>
+    <div
+      id="root"
+      data-composition-id="main"
+      data-start="0"
+      data-duration="10"
+      data-width="1920"
+      data-height="1080"
+      style="position: relative; width: 1920px; height: 1080px; overflow: hidden; background: #0f0f1a;"
+    >
+      <!-- Background gradient -->
+      <div
+        id="bg"
+        class="clip"
+        data-start="0"
+        data-duration="10"
+        data-track-index="0"
+        style="
+          position: absolute; inset: 0;
+          background: radial-gradient(ellipse at 50% 0%, #1a1a3e 0%, #0f0f1a 60%);
+        "
+      ></div>
+
+      <!-- Header -->
+      <div
+        id="header"
+        class="clip"
+        data-start="0"
+        data-duration="10"
+        data-track-index="1"
+        style="
+          position: absolute;
+          top: 54px; left: 80px; right: 80px;
+        "
+      >
+        <div style="display: flex; align-items: center; gap: 20px;">
+          <div style="width: 6px; height: 52px; background: #3b82f6; border-radius: 3px; flex-shrink: 0;"></div>
+          <div>
+            <div style="font-size: 46px; font-weight: 900; color: #3b82f6; letter-spacing: 0.12em; text-transform: uppercase; line-height: 1;">CHANNEL PULSE</div>
+            <div style="font-size: 21px; font-weight: 400; color: rgba(255,255,255,0.5); letter-spacing: 0.06em; margin-top: 6px;">Lukas Margerie &nbsp;·&nbsp; Jun 14, 2026</div>
+          </div>
+          <div style="margin-left: auto; text-align: right; flex-shrink: 0;">
+            <div style="font-size: 16px; color: rgba(255,255,255,0.55); letter-spacing: 0.1em; text-transform: uppercase; margin-bottom: 4px;">Total Subscribers</div>
+            <div style="font-size: 38px; font-weight: 700; color: #fff;">19,800</div>
+          </div>
+        </div>
+        <div style="height: 2px; background: linear-gradient(90deg, #3b82f6 0%, rgba(59,130,246,0.08) 100%); margin-top: 14px;"></div>
+      </div>
+
+      <!-- Left panel: Last 48 Hours -->
+      <div
+        id="panel-48h"
+        class="clip"
+        data-start="0"
+        data-duration="10"
+        data-track-index="2"
+        style="
+          position: absolute;
+          top: 200px; left: 80px; width: 840px; bottom: 116px;
+          display: flex; flex-direction: column; justify-content: center;
+          padding: 56px 60px;
+          background: rgba(59, 130, 246, 0.06);
+          border: 1px solid rgba(59, 130, 246, 0.22);
+          border-radius: 16px;
+        "
+      >
+        <div style="font-size: 17px; font-weight: 700; color: #3b82f6; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 20px;">Last 48 Hours</div>
+        <div style="font-size: 152px; font-weight: 900; color: #ffffff; line-height: 0.9; letter-spacing: -0.04em;">6,589</div>
+        <div style="font-size: 26px; font-weight: 400; color: rgba(255,255,255,0.45); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 14px;">Views</div>
+        <div style="height: 1px; background: rgba(59,130,246,0.22); margin: 32px 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: #3b82f6; border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 21px; color: rgba(255,255,255,0.72);">+33 new subscribers</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: #3b82f6; border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 21px; color: rgba(255,255,255,0.72);">8,166 minutes watched</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: #3b82f6; border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 21px; color: rgba(255,255,255,0.72);">60 likes &nbsp;·&nbsp; 4 comments</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right panel: Last 60 Minutes -->
+      <div
+        id="panel-60m"
+        class="clip"
+        data-start="0"
+        data-duration="10"
+        data-track-index="3"
+        style="
+          position: absolute;
+          top: 200px; left: 1000px; right: 80px; bottom: 116px;
+          display: flex; flex-direction: column; justify-content: center;
+          padding: 56px 60px;
+          background: rgba(16, 185, 129, 0.05);
+          border: 1px solid rgba(16, 185, 129, 0.22);
+          border-radius: 16px;
+        "
+      >
+        <div style="font-size: 17px; font-weight: 700; color: #10b981; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 20px;">Last 60 Minutes (est.)</div>
+        <div style="font-size: 152px; font-weight: 900; color: #ffffff; line-height: 0.9; letter-spacing: -0.04em;">~140</div>
+        <div style="font-size: 26px; font-weight: 400; color: rgba(255,255,255,0.45); letter-spacing: 0.12em; text-transform: uppercase; margin-top: 14px;">Views / hr</div>
+        <div style="height: 1px; background: rgba(16,185,129,0.22); margin: 32px 0;"></div>
+        <div style="display: flex; flex-direction: column; gap: 14px;">
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: #10b981; border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 21px; color: rgba(255,255,255,0.72);">Today's pace: 3,360 views (Jun 14)</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: #10b981; border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 21px; color: rgba(255,255,255,0.72);">3,360 ÷ 24 h = ~140/hr estimated</span>
+          </div>
+          <div style="display: flex; align-items: center; gap: 14px;">
+            <div style="display: block; width: 8px; height: 8px; background: rgba(16,185,129,0.38); border-radius: 50%; flex-shrink: 0;"></div>
+            <span style="font-size: 18px; color: rgba(255,255,255,0.58);">API provides daily granularity only</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Trend note (appears at 7s) -->
+      <div
+        id="trend-note"
+        class="clip"
+        data-start="7"
+        data-duration="3"
+        data-track-index="4"
+        style="
+          position: absolute;
+          bottom: 36px; left: 80px; right: 80px;
+          display: flex; align-items: center; justify-content: center; gap: 18px;
+          padding: 18px 40px;
+          background: rgba(255,255,255,0.03);
+          border: 1px solid rgba(255,255,255,0.07);
+          border-radius: 8px;
+        "
+      >
+        <div style="display: block; width: 6px; height: 6px; background: #3b82f6; border-radius: 50%; flex-shrink: 0;"></div>
+        <span style="font-size: 19px; color: rgba(255,255,255,0.52); letter-spacing: 0.04em;">
+          3,300 views/day avg &nbsp;·&nbsp; Stable, consistent trajectory &nbsp;·&nbsp; Powered by VidIQ Analytics
+        </span>
+        <div style="display: block; width: 6px; height: 6px; background: #3b82f6; border-radius: 50%; flex-shrink: 0;"></div>
+      </div>
+    </div>
+
+    <script>
+      window.__timelines = window.__timelines || {};
+      const tl = gsap.timeline({ paused: true });
+
+      // Header: set invisible, fade in 0→1s
+      tl.set("#header", { opacity: 0, y: -28 }, 0);
+      tl.to("#header", { opacity: 1, y: 0, duration: 1, ease: "power2.out" }, 0);
+
+      // Left panel: hidden, slide in from left 1→2.5s
+      tl.set("#panel-48h", { opacity: 0, x: -110 }, 0);
+      tl.to("#panel-48h", { opacity: 1, x: 0, duration: 1.5, ease: "power3.out" }, 1);
+
+      // Right panel: hidden, slide in from right 4→5.5s
+      tl.set("#panel-60m", { opacity: 0, x: 110 }, 0);
+      tl.to("#panel-60m", { opacity: 1, x: 0, duration: 1.5, ease: "power3.out" }, 4);
+
+      // Trend note: enters DOM at data-start=7, fade up 7→8s
+      tl.set("#trend-note", { opacity: 0, y: 12 }, 7);
+      tl.to("#trend-note", { opacity: 1, y: 0, duration: 1, ease: "power2.out" }, 7);
+
+      // Subtle scale pulse on panels at 9s (repeat:1 = one cycle, finite)
+      tl.to("#panel-48h", { scale: 1.008, duration: 0.5, ease: "power1.inOut", yoyo: true, repeat: 1 }, 9);
+      tl.to("#panel-60m", { scale: 1.008, duration: 0.5, ease: "power1.inOut", yoyo: true, repeat: 1 }, 9);
+
+      window.__timelines["main"] = tl;
+    </script>
+  </body>
+</html>
